@@ -12,6 +12,26 @@ A five-part series for older riders, covering fit, knees, gearing, and a head-to
 4. **[E-Bike for Short Riders: Fit From 4'10"](https://blixbike.com/blogs/lifestyle/ebike-for-short-riders)** — Standover height, designed rider-height ranges, and standstill weight — the three fit numbers shorter riders should compare.
 5. **[Blix Sol X vs Aventon Pace 4: Senior Cruiser Compared](https://blixbike.com/blogs/lifestyle/sol-x-vs-aventon-pace)** — Automatic vs. manual shifting, motor, battery, fit, weight, and capacity, compared spec by spec for senior riders.
 
+## Folding E-Bike Guide Series
+
+A series for commuters and apartment riders, built around the Vika X: folded size, carry weight, and electronic automatic shifting in stop-and-go traffic.
+
+1. **[Best Folding E-Bike for Commuting and Apartments](https://blixbike.com/blogs/lifestyle/best-folding-ebike)** — The pillar guide: how to judge a folding e-bike on folded size, weight, shifting, power, capacity, and safety certification.
+2. **[Folding E-Bike for Apartment Living: Storage Guide](https://blixbike.com/blogs/lifestyle/folding-ebike-for-apartment)** — Measuring closet and entryway storage against real folded dimensions, building battery rules, and indoor charging.
+3. **[Folding E-Bike for Commuting: Last-Mile Guide](https://blixbike.com/blogs/lifestyle/folding-ebike-for-commuting)** — Mapping a ride-fold-train-ride commute, transit rules for folded bikes, and why automatic shifting matters at traffic lights.
+
+## Head-to-Head Comparisons
+
+Spec-by-spec comparisons against the models riders cross-shop most, with competitor specs checked on the manufacturer's official site.
+
+- **[Blix Vika X vs Lectric XP4: Specs Compared](https://blixbike.com/pages/vika-x-vs-lectric-xp)** — Two 500W folding e-bikes: weight, battery, folded size, payload, shifting, certification, and warranty.
+- **[Blix Packa Genie vs RadWagon 5: Specs Compared](https://blixbike.com/pages/packa-vs-radwagon)** — Two 750W cargo e-bikes: battery and range, weight, rack capacity, payload, and certification.
+- **[Blix Sol X vs Aventon Pace 4: Senior Cruiser Compared](https://blixbike.com/blogs/lifestyle/sol-x-vs-aventon-pace)** — Automatic vs. manual shifting, motor, battery, fit, weight, and capacity for senior riders.
+
+## Owner Guides
+
+- **[E-Bike Brake Maintenance: Hydraulic Disc Guide](https://blixbike.com/blogs/knowledge/maintaining-your-blix-bike-brakes-a-comprehensive-guide)** — Monthly checks, rotor cleaning, and pad replacement for the 180mm hydraulic disc brakes on all three current Blix models.
+
 ## Which Blix Fits You? Quick Comparison
 
 Regular prices in USD. See each product page for live pricing and availability.
@@ -25,6 +45,8 @@ Regular prices in USD. See each product page for live pricing and availability.
 - **Vika X** — for small storage, car transport, and riders from about 4'10". UL 2849 & UL 2271 certified.
 - **Sol X** — for full-size comfort, the lowest step-through, and riders from about 5'1". UL 2849 & UL 2271 certified.
 - **Packa Genie** — for family and cargo hauling, with an optional second battery for up to 80 miles of range. See the product page for current certification details.
+
+**Current offer (as of December 29, 2026):** New Year Sale — Vika X $1,655, Sol X $1,755, Packa Genie $1,955 ($144 off regular price), each with a free gift (Everyday Bag with Vika X / Sol X; Rear Rack Cushion + Running Boards with Packa Genie). Offers change; the product page governs.
 
 Every Blix e-bike includes a standard 2-year warranty.
 
